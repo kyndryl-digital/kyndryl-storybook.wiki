@@ -2,11 +2,15 @@
 
 ### 1. Tag release
 
+[Semantic release](https://semantic-release.gitbook.io/semantic-release/) will analyze the commit messages for the feat/fix prefix to determine the next version number and will tag accordingly, setup a release inside Github, and will generate release notes. Additionally, it will close issues associated with the different pull requests.
+
 ```
 GH_TOKEN=YOURE_PERSONAL_GITHUB_TOKEN_HERE npx semantic-release --no-ci
 ```
 
 ### 2. Publish Storybook to gh-pages
+
+This step will run the Storybook build and push it out to Github pages automatically.
 
 https://kyndryl-digital.github.io/kyndryl-design-system/
 
@@ -14,7 +18,7 @@ https://kyndryl-digital.github.io/kyndryl-design-system/
 npm run publish
 ``` 
 
-Alternative option...
+(Alternative option...)
 ```
 npm run build:storybook 
 npx gh-pages -d storybook-static
